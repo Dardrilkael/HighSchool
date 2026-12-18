@@ -1,6 +1,6 @@
 # Temporary PDF content audit
 
-PDF count: 131. First two pages extracted with Poppler; source PDFs were not modified.
+PDF count: 131. First two pages extracted; scanned PDFs received OCR. Original PDFs were not modified.
 
 ## Exact byte-identical duplicates
 
@@ -9,6 +9,12 @@ PDF count: 131. First two pages extracted with Poppler; source PDFs were not mod
 - Fisica/Listas/Vectors/AULA_9_Espacos_Vetoriais_Euclidianos_Felipe (1).pdf = Fisica/Listas/Vectors/AULA_9_Espacos_Vetoriais_Euclidianos_Felipe.pdf
 - Ingles/advanced-2015-sample-papers-1/168194-c2-proficiency-teachers-handbook.pdf = Ingles/advanced-2015-sample-papers-1/26805-computer-based-advanced-listening-answer-key-2015.pdf
 - Matematica/1559485449973_Cap 16 a 20 - Respostas.pdf = Matematica/Livros/Cap 16 a 20 - Respostas.pdf
+
+## Same extracted text across entire PDFs
+
+- Biologia/2o-ano/2o-bimestre/Aula-2/IFF_2_ano_FUNGOS.pdf = Biologia/2o-ano/2o-bimestre/Aula-3/IFF_2_ano_FUNGOS.pdf
+- Fisica/Listas/Magnetism/magnetismo_revisao_ime_eletromagnetismo_ita (1).pdf = Fisica/Listas/Magnetism/magnetismo_revisao_ime_eletromagnetismo_ita.pdf
+- Fisica/Listas/Vectors/AULA_9_Espacos_Vetoriais_Euclidianos_Felipe (1).pdf = Fisica/Listas/Vectors/AULA_9_Espacos_Vetoriais_Euclidianos_Felipe.pdf
 
 ## Per-file first-page evidence
 
@@ -117,12 +123,76 @@ Aula 1 - Automação de sistemas 15 e-Tec Brasil
 e-Tec Brasil 16 Automação de Sistemas
 
 ### Automacao/PARECER_CEP_4401780 e TCLE.pdf
-- Size: 3580193 bytes | Pages: 7 | SHA-256: 254020b1f7195fefe65716051910956485f96af35b07fe6cee887707a80e2fab
+- Size: 3580193 bytes | Pages: 7 | SHA-256: 254020b1f7195fefe65716051910956485f96af35b07fe6cee887707a80e2fab | OCR used
 - PDF title: PB_PARECER_CONSUBSTANCIADO_CEP_4401780
 - PDF author: gcost
 
 --- EXTRACTED TEXT ---
-[No extractable text on first two pages]
+= INSTITUTO FEDERAL DE
+5 EDUCAÇÃO, CIÊNCIA E
+Ha sc TECNOLOGIA DO RIO DE
+E JANEIRO - IFRJ
+
+PARECER CONSUBSTANCIADO DO CEP
+
+DADOS DO PROJETO DE PESQUISA
+
+Título da Pesquisa: Educação Jurídica no Ensino Médio Integrado - Efetividade para Formação Integral na
+Educação Profissional Tecnológica: Estudo de Caso no Instituto Federal Fluminense
+
+Pesquisador: GISELE CARVALHO DA SILVA COSTA NOGUEIRA
+
+Área Temática:
+
+Versão: 1
+
+CAAE: 39239320.0.0000.5268
+
+Instituição Proponente: INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA
+Patrocinador Principal: Financiamento Próprio
+
+DADOS DO PARECER
+
+Número do Parecer: 4.401.780
+
+Apresentação do Projeto:
+
+Na presente pesquisa sera abordada a educacao juridica, no ensino medio integrado, visando a efetividade
+da formacao integral, no ambito da educacao profissional tecnologica, em unidades da Rede Federal de
+Educacao Profissional, Cientifica e Tecnologica (RFEPCT). Os Institutos Federais de Educacao, Ciencia e
+Tecnologia (IFs), aspirando curriculos de qualidade em seus cursos do ensino medio integrado, buscam
+integrar conhecimentos basicos e tecnicos, suprindo nao so as demandas do mercado, mas, sobretudo
+objetivando uma formacao integral de seus alunos, por meio de estimulos e apoio a processos educativos
+que levem a geracao de trabalho e renda e a emancipacao do cidadao na perspectiva do desenvolvimento
+socioeconomico local e regional. Deste modo, com a pesquisa busca-se avaliar a efetividade da educacao
+jurídica, no ensino medio integrado, para a educacao profissional tecnologica, com vista a construcao do
+pensamento critico de uma sociedade livre, justa e solidaria, como defendido pela constituicao brasileira.
+Tem-se como hipotese implementar de forma extracurricular o conteudo transversal de educacao jurídica,
+disseminando informacoes e conhecimentos basicos jurídicos, sobretudo, relacionados aos direitos e
+garantias fundamentais constitucionais, a fim de atingir, verdadeiramente, as finalidades educacionais da
+formacao integral e as metas instituidas pela Constituicao do Brasil e pela Lei de Diretrizes e Bases da
+Educacao Nacional. Para tanto, propoe-se realizar uma avaliacao diagnostica, por meio de pesquisa
+exploratorio- descritiva, sobre temas jurídicos de interesses para a
+
+Endereço: Rua Buenos Aires, 256, cobertura
+
+Bairro: Centro CEP: 20061-002
+UF: RJ Municipio: RIO DE JANEIRO
+Telefone: (21)3293-6034 E-mail: cep@ifj.edu.br
+
+Pagina 01 de 05
+
+[OCR: scanned page]
+memo rma TECNOLOGIA DO RIO DE
+= JANEIRO - IFRJ
+
+Continuação do Parecer: 4.401.780
+
+E INSTITUTO FEDERAL DE
+Es EDUCAÇÃO, CIÊNCIA E
+we
+
+comunidade discente,  ...[truncated]
 
 ### Automacao/apostila 2_1ef5c8b85f6ea50dc91b9b12c30c4431.pdf
 - Size: 968894 bytes | Pages: 19 | SHA-256: a3f4fd376c946e3b4b5b8f41cf95ed51902a979d30f89604b427ecd7af6f0bc2
@@ -4495,34 +4565,470 @@ Introdução
 3.1. A consolidação da Independência
 
 ### Historia/5/DELGADO - Crônica de um golpe anunciado_c5df1392091630ed5e8d29f1f3a4ee9d.pdf
-- Size: 2455808 bytes | Pages: 5 | SHA-256: 13b1dccdaffbbd674819df3fd8d5feb979475907359774c9b02dcd571b71f7c5
+- Size: 2455808 bytes | Pages: 5 | SHA-256: 13b1dccdaffbbd674819df3fd8d5feb979475907359774c9b02dcd571b71f7c5 | OCR used
 
 --- EXTRACTED TEXT ---
-[No extractable text on first two pages]
+26
+
+4() Ano
+
+Lucília de Almeida Neves Delgado
+
+Articulações para derrubar João Goulart começaram antes
+
+mesmo da sua posse
+
+queda do presidente João Goulart não
+chegou a ser surpresa para muitos brasi-
+
+leiros. Sua posse, que se seguiu à renúncia
+
+do presidente Jânio Quadros, de quem
+
+era vice-presidente, deu-se num ambiente político
+extremamente conturbado. Expressivos setores das
+Forças Armadas tentaram impedir que Jango, um tra-
+balhista e getulista histórico, assumisse a Presidência.
+O quadro se complicou ainda mais, pois o vice-
+presidente, no momento em que Jânio renunciou, es-
+tava em viagem oficial à República Popular da China,
+então presidida por Mao Tsé-Tung, o histórico líder
+comunista da revolução chinesa, No apogeu da guer-
+ra fri
+plia
+dos exclusivamente ao bloco capitalista. Anteriormen-
+
+Goulart era um obstinado defensor da am-
+
+ão das relações do Brasil com países não vincula-
+
+te, como vice-presidente de Juscelino Kubitschek, vi-
+sitara a União Soviética, fato que já havia causado
+grande desconforto aos políticos anti-reformistas e a
+importantes setores das Forças Armadas,
+
+Naquele mês de agosto de 1961, no campo da po-
+litica, o Brasil estava dividido, e a posse de Joao
+Goulart foi antecedida de grande mobilização poli-
+tica, tanto por parte dos que o apoiavam como de
+seus opositores. Dentre as ações desenvolvidas pelos
+janguistas pela posse de seu líder destacou-se uma
+greve nacional, de grande envergadura, em “defesa
+da ordem constitucional”, que daria origem ao
+Comando-Geral dos Trabalhadores no Brasil (CGT)
+e à atuação da “cadeia da legalidade”.
+
+Implementada por iniciativa de Leonel Brizola, pe-
+tebista histórico e governador do Rio Grande do Sul,
+
+[OCR: scanned page]
+adeia da legalidade” era constituída de programa-
+ções radiofônicas ouvidas em quase todas as cidades
+do Brasil e tinha como objetivo exclusivo defender a
+posse de João Goulart na Presidência da República.
+
+Já os opositores do presidente atuaram com maior
+s esferas institucionais da política, especial-
+mente no parlamento. Liderados principalmente pe
+los ministros militares
+nistas históricos, não mediram esforços para evitar a
+chegada do adversário trabalhista ao Planalto.
+
+A bipolaridade dos tempos da guerra fria ecoava
+de forma direta no cotidiano da política nacional e na
+economia brasileira. A fundação da Escola Superior
+de Guerra (ESG) em 1949 incluiu-se na dinâmica da
+história brasileira como um fato que ganharia desdo:
+bramentos importantes devido à sempre ativa parti-
+cipação dos militares na vida política nacional. Os
+militares ligados à ES
+
+ênfase
+
+de Jânio  ...[truncated]
 
 ### Historia/5/GOMES - A última cartada_b2901f9622a3f5d604de4acf0e889714.pdf
-- Size: 2859340 bytes | Pages: 6 | SHA-256: 4f3b712055ed1a1122ed1f25d60687d2f537540d5b3584ed880b56c50025e192
+- Size: 2859340 bytes | Pages: 6 | SHA-256: 4f3b712055ed1a1122ed1f25d60687d2f537540d5b3584ed880b56c50025e192 | OCR used
 
 --- EXTRACTED TEXT ---
-[No extractable text on first two pages]
+«= Ângela de Castro Gome
+
+A ultima cartada
+
+Vivo ou morto, Getúlio é o grande mito
+político da nossa história recente. Seu
+suicídio foi um golpe de mestre. mobilizando
+
+a
+
+os inimigos, ele possibilitou a manutenção da
+
+ordem democrática e a eleição de Juscelino, em 1955
+
+suicídio de Getúlio Vargas, ocorrido há
+cinquenta anos, foi um acontecimento
+
+trágico e único na História do Brasil,
+
+razão pela qual vem sendo recordado e
+
+reforçado por múltiplos mecanismos da memória
+Não fosse isso suficiente, o ano de 2004 também assi
+nala os quarenta anos do golpe civil-militar de 1964,
+outro evento traumático da política nacional, que
+
+guarda com o suicídio um laço fundamental. Não só
+os analistas politicos profissionais, como também
+grande parte da população que tem acesso a informa
+ções, sabem e repetem que o suicídio adiou por dez
+anos o golpe. Ou seja, se Vargas não tivesse dado um
+tiro no coração, a conspiração que então se armava
+contra ele dificilmente seria evitada.
+
+O segundo governo Vargas (1950-54) não trans-
+correu em clima de trangitilidade, tendo o presidente
+
+so!
+
+do, sistematicamente, a oposição da maioria da
+imprensa e de grande parte de setores políticos e mi-
+litares. Mas, em agosto de 1954, uma grave crise se
+instalara com o atentado ao jornalista Carlos Lacerda,
+desencadeando um impasse de graves proporções,
+onde se opunham um presidente eleito, gozando ain-
+da de grande popularidade, e uma ferrenha e aguerri-
+da oposição civil e militar, que acusava o governo, es
+pecificamente o próprio Vargas, de estar envolvido
+
+em um “mar de lama”. Tudo isso, é bom lembrar, ten-
+
+do como cenário a Guerra Fria, que alimentava o me-
+do aos comunistas e também aos sindicalistas
+
+A tensão chegou a tal ponto que a renúncia do pre
+sidente foi pedida, ficando claro que, se ele não se afas
+tasse, seria deposto mais uma vez. Foi nessas circuns-
+tâncias que Vargas se matou, num derradeiro golpe
+político que visava reverter uma situação que vinha
+
+beneficiando os antigetulistas. Lançando sobre eles seu
+
+[OCR: scanned page]
+cadáver, Vargas, como escreveu na carta-testamento,
+oferecia seu corpo em defesa do povo e da patria, sain-
+do da vida para entrar na História. Nunca se saberá o
+que teria acontecido no Brasil caso Vargas não tivesse
+se matado. Mas é certo que sua morte transformou o
+
+equilíbrio das forças políticas vigente, bloqueando o
+golpe que se armava e possibilitando a manutenção da
+legalidade constitucional, com a realização das eleições
+para presidente, em que saiu vitorioso
+Juscelino Kubitschek. Importa assim
+ressaltar o “sucesso” imediato do suicí-
+dio pa ...[truncated]
 
 ### Historia/5/KORNIS - Os Anos Dourados_04645905a2d5aa7e2570d1a6991c2d58.pdf
-- Size: 1874535 bytes | Pages: 4 | SHA-256: 9ec28ab89efe7969acf872d3f2f64d1b465d9e1ac1662d81e90e479462d17562
+- Size: 1874535 bytes | Pages: 4 | SHA-256: 9ec28ab89efe7969acf872d3f2f64d1b465d9e1ac1662d81e90e479462d17562 | OCR used
 
 --- EXTRACTED TEXT ---
-[No extractable text on first two pages]
+a
+MM
+
+= Môllica Almeida Korml
+
+nr
+
+Os anos dburados— | =
+
+Com transformações profundas em todos os:setores culturais,
+o governo de JK acabou associado a uma imagem de utopia
+
+Es
+é progpesgina qual até o presidente bra “bossa-nova”
+7]
+
+nm
+
+[OCR: scanned page]
+“Bossa nova mesmo é ser presidente
+
+desta terra descoberta por Cabral.
+
+Para tanto, basta ser tão simplesmente
+
+simpático, risonho, original”
+
+Trecho da música “Presidente bossa-nova”, de Juca Ch:
+
+(,
+
+f
+
+á vinte anos, com a retomada da de-
+mocracia no país, a figura de Juscelino
+Kubitschek e sua atuação
+o Presidência da República, entre 1956 e
+1961, se tornaram importantes referências de um mo-
+mento de otimismo e esperança com o qual a chama-
+da “Nova República” procurava se identificar. A era JK
+estava em toda parte, do rosto do presidente na nota
+de 100 mil cruzeiros — a primeira emitida pelo novo
+governo, em 1985 — à minissérie Anos dourados, exibi-
+da em 1986 pela Rede Globo, ambientada naquele pe-
+ríodo, Mas por que aqueles anos seriam “dourados”?
+O desenvolvimento econômico e a estabilidade politi-
+ca são elementos importantes nessa percepção, mas os
+aspectos social e cultural são igualmente relevantes,
+Ao longo da década de 1950, especialmente duran-
+
+teo governo JK, a sociedade brasileira se consolidou
+como urbana e industrial, com alterações importantes
+no consumo e no comportamento da população,
+como bem reflete a publicidade. Eletrodomésticos
+automóveis de todos os tipos, casas e mobilias com
+
+frente da
+
+menos adornos, produtos feitos de plástico e fibras
+sintéticas, trazendo a idéia de uma vida mais prática
+e menos cara. Na esteira da influência dos Estados
+Unidos após o fim da Segunda Guerra Mundial, em
+1945,0 comportamento das populaçõ
+tia cada vez mais um estilo de vida norte-americano.
+
+Ao mesmo tempo, os meios de comunicação se
+ampliavam, aumentando a oferta de informação e
+
+'s urbanas refle-
+
+Hoje tudo 6 mais
+cil, rápido e prático
+comos
+
+Aparelhos Eletricos
+
+entretenimento. Enquanto crescia a tiragem de jornais
+e revistas, o rádio ampliava ainda mais sua presença,
+com radionovelas e programas musicais e humoris-
+ticos quebrando recordes de audiência. Muitas vezes
+realizados ao vivo, os musicais alcançaram um imenso
+sucesso, aprofundando o papel do rádio, em parti-
+cular da Rádio Nacional, como importante agente de
+veiculação da cultura brasileira através da difusão de
+vários gêneros musicais. Uma das práticas mais bem-
+sucedidas era o lançamento de músicas populares que
+seriam veiculadas nas chamadas “chanchadas”, filmes
+surgidos no início dos anos 40 que mesclavam co-
+média e mus ...[truncated]
 
 ### Historia/5/MOREIRA - Um salto para o futuro_d7965a748f7018eae815d1e166dcbbe4.pdf
-- Size: 2229995 bytes | Pages: 5 | SHA-256: 0861bc03d4f5e90b7d2933586d6b669db942131835f9c775fe341bf7dac9971c
+- Size: 2229995 bytes | Pages: 5 | SHA-256: 0861bc03d4f5e90b7d2933586d6b669db942131835f9c775fe341bf7dac9971c | OCR used
 
 --- EXTRACTED TEXT ---
-[No extractable text on first two pages]
+Um salto para o futuro
+
+Político habilidoso e carismático, Juscelino Kubitschek
+
+cc
+
+Fabrica da Willys
+Overland do Brasil em
+São Bernardo do
+Campo, São Paulo. A
+indústria
+automobilística foi um
+dos investimentos
+mais bem-sucedidos
+do Plano de Metas de
+JK: conciliando
+estrangeiros, o setor
+chegou a atingir até o
+ano de 1960, a marca
+de 321 mil veículos
+
+obteve êxitos na execução de seu ambicioso Plano de Metas.
+
+Mas enfrentou acusações de entreguismo e corrupção
+
+O lem
+
+campanha
+Kubitschek, em 19
+
+de forma s
+
+propun
+
+a uma idéia que se tor-
+
+governo (1
+
+nou central para compreender o seu
+1961): a de que por meio do planejamento econômi-
+co e de investimentos públicos e privados nos setores
+corretos da economia era possível realizar, em um
+
+mandato presidencial, então de cinco anos, a rápida
+
+industrialização do país, superando o subdesenvol-
+vimento, a pobreza e as desigualdades sociais.
+
+O ambicioso projeto de JK ficou conhecido co-
+mo desenvolvimentismo e se baseava no Plano de
+Met
+
+trinta itens, distribuídos entre os setores de energia
+
+nvestimentos dividido em
+
+as, um prog)
+
+indústria de base e educa
+
+ção. A construção de Brasília só foi incorporada ao
+
+programa durante a campanha presidencial, mas
+
+rapidamente se transformou em uma das prioridades
+
+de JK, que a definiu como “a grande meta de inte-
+ar o salto industrial al-
+
+os investimentos na-
+
+gração nacional”. Para ale:
+
+mejado, o Plano incentiv
+
+cionais e estrangeiros, procurando ampliar o parque
+
+produtivo, além de prever grandes investimentos
+
+estatais em rodovias, fer mento
+
+ias, portos, refine
+
+de petróleo e na geração de energia elétrica.
+
+O êxito governamental na implementação do
+
+Plano de Metas foi notável. O país cresceu a uma ta-
+1 de 8,19%, bem maior, para se ter um
+
+dado de comparação, do que os modestos índices de
+
+xa média ai
+
+[OCR: scanned page]
+|
+
+——
+
+crescimento do PIB (Produto Interno Bruto) duran
+
+te o governo de Fernando Henrique (2,3% anuais) e
+dos atuais 2,7% do governo Lula. A implantação da
+indústria automobilística (meta 27) é um bom
+
+Metas
+
+olvimentista lidava com
+
+exemplo do sucesso alcançado pelo Plano de
+
+e de como a política dese
+
+as disputas de interesses do período. A equipe econó
+mica construiu uma espécie de acordo
+tácito no setor automobilístico, reser
+vando a produção de autopeças para
+
+o empresariado nacional e cedend
+
+às multinacionais o controle das
+
+montadoras. E apesar dos protestos [iy
+
+nacionalistas, que reclamavam que o o
+
+governo privilegiava o capital estran
+
+geiro, o fato é que o conjunto do setor
+
+foi muito bem-sucedido. Em 1960, 0
+
+desempenho estava ...[truncated]
 
 ### Historia/5/REIS FILHO - O sol sem peneira_50fbf90e03696f2cb1b24951da77244c.pdf
-- Size: 2629085 bytes | Pages: 5 | SHA-256: c8b4a355567628f02a8d4bf11d2bb732db5600e628eb0f36cf41a2ecf71d0528
+- Size: 2629085 bytes | Pages: 5 | SHA-256: c8b4a355567628f02a8d4bf11d2bb732db5600e628eb0f36cf41a2ecf71d0528 | OCR used
 
 --- EXTRACTED TEXT ---
-[No extractable text on first two pages]
+K. ditadura militar no Brasil
+
+ORNOU-SE LUGAR-COMUM DENOMINAR O regime
+político que existiu de 1964 a 1979 de “ditadura
+militar”. Trata-se de um exercício de memória, em
+contradição com numerosas evidências, e que só se
+mantém graças a poderosos e diferentes interesses,
+e também a hábitos adquiridos e à preguiça inte-
+lectual. O problema é que esta memória em nada
+contribui para a compreensão da história recente
+do país e da ditadura em particular.
+
+É inútil esconder a participação de amplos seg-
+mentos da população no movimento que levou à
+instauração da ditadura em 1964. É como tapar o
+
+sol com a peneira. As Marchas da Família com Deus
+
+[OCR: scanned page]
+O Golpe de 1964
+
+19
+AM
+
+pela Liberdade mobilizaram dezenas de milhões
+de pessoas, de todas as classes sociais, contra o go-
+verno João Goulart. A primeira marcha realizou-se
+em São Paulo, em 19 de março de 1964, reunindo
+cerca de meio milhão de pessoas. Foi convocada
+em reação ao Comício pelas Reformas que teve
+lugar uma semana antes, no Rio de Janeiro, com
+350.000 pessoas. Depois da de São Paulo, houve
+a chamada Marcha da Vitória, para comemorar o
+triunfo do golpe, no Rio de Janeiro, em 2 de abril.
+Narra a lenda que um milhão de pessoas compa-
+
+receram. Um exagero. No entanto, esteve ali, no
+mínimo, a mesma quantidade de pessoas que em
+São Paulo. Em seguida, sucederam-se marchas em
+todas as capitais dos estados, sem falar em outras,
+incontáveis, em cidades médias e pequenas. Até
+
+setembro de 1964, marchou-se sem descanso no
+país. Mesmo descontada a tendência humana de
+aderir aos vencedores, ou, simplesmente, à ordem,
+tratava-se de um impressionante movimento de
+massas de apoio ao golpe.
+
+Nas marchas desaguaram sentimentos dissemi-
+nados na sociedade, entre os quais, e principalmen-
+te, “o medo, um grande medo”. De que as gentes
+que marcharam tinham medo? Tinham medo das
+anunciadas reformas. O que estas preconizavam?
+Entre outras coisas, prometiam acabar com o lati-
+fúndio e a presença dos capitais estrangeiros, con-
+ceder o voto aos analfabetos (então, quase 45% dos
+adultos) e aos soldados, proteger os assalariados e
+os inquilinos, mudar radicalmente os padrões de
+ensino e aprendizado, alterar o sistema bancário
+e estimular a chamada cultura nacional. Se aplica-
+das, as reformas revolucionariam o país. Por isso
+entusiasmavam tanta gente, Mas metiam medo em
+outras tantas. Iriam abalar e subverter tradições
+consagradas, questionar hierarquias de saber e de
+poder. E se o país mergulhasse no caos, na negação
 
 ### Historia/Tempos de Glória, anos dourados (1).pdf
 - Size: 61465 bytes | Pages: 3 | SHA-256: 004111bc03e7982d7026fa44a462e17c7feb21e77ebd3efe38c06246b5dec198
@@ -5010,13 +5516,227 @@ o estabelecimento de padrões ou critérios, observação do desempenho, compara
 desempenho com o padrão estabelecido e a ação corretiva. O cont ...[truncated]
 
 ### Matematica/1559485449973_Cap 16 a 20 - Respostas.pdf
-- Size: 1223442 bytes | Pages: 4 | SHA-256: f2e53f069d15568baf8caccf952d548dd7dcf2e1eaf5c37c42be722eff7c6b9a
+- Size: 1223442 bytes | Pages: 4 | SHA-256: f2e53f069d15568baf8caccf952d548dd7dcf2e1eaf5c37c42be722eff7c6b9a | OCR used
 - PDF title: Novo Documento 2019-04-29 11.04.04
 - PDF author: CamScanner
 
 --- EXTRACTED TEXT ---
+Respostas
+
+Ea —=
+Capitulo 14
+
+1. Índice 1.
+
+2. Indice = 2
+4.25 m 5.10 m
+3 3
+6.a) Ei d ir
+4 4
+Dica as A
+7. Sim
+8.0) 90º
+b) senB =
+
+sen€ =
+
+9.0) senG = 11;
+6
+W
+
+pent
+
+b) 25 cme S/TT cm
+
+ST, y, fT
+
+ay 5
+
+= Sitgem So
+
+Wgsena= Spilga= 15
+
+b) 41,6 m
+12.0,173
+
+14. Poste: 18 m; fios: 21,2 me 26,9 m apro-
+ximadamente
+
+15. AC = 8 cm; m(B) = 53°; m(C] = 37°
+
+13.0,3098
+
+0,6; cos B = 0,8;
+
+16.0) sen B
+5; B = 37°
+
+tg B = 0,
+
+b}senB = 4; cosB
+
+tgB=
+
+17.0) sen 45° =
+
+ig 45° = 1
+
+b) sen 30
+
+43
+=
+
+cd) sen 60° =
+1960" = fT
+12.0)x=6 Jx=6 eJx=10
+bx=94 dx=6 Bx=512
+19.4=50,/3 20.5/m 21.22 m
+
+22,(20+6fF)m 23, 50./ m
+24. 540 m; oproximadamente 2062 m.
+25.R$ 10,00
+
+26.59,7m 275,04 m
+
+28, 120m
+
+29.b) 600(3 - /3)m =780m
+
+30.408m 31.5.3 e5
+
+32. 188 unidades de comprimento
+
+33.391,40m 34.6633km
+
+35.30º 36. Aproximadamente 41º.
+
+37.0)5m/92 b)35/3 N
+
+38.160) so dé
+
+Desafio em dupla - ==
+hep. O Briga
+“Pqge-tgp
+
+Para refletir
+
+Pégina 188
++ Para que o indice sejo 1, a altura e o afas-
+tamento devem ser iguais.
+Para que o indice seja maior que 1, a altu-
+ra deve ser maior que o afastamento.
++ A de indice de subida moicr.
+Página 189
+hy hz
+ca<p dic dr,
+B a a
++ Ângulo a; sen a; ângulo de subida a (de
+
+seno maior).
+* A que tem ângulo de subida B; cos B; ôn-
+gulo de subido a (de cosseno menor)
+
+Capítulo 15
+
+mL af
+AZ AT
+i 4-2
+2.0)0 )0
+a. 100/27 4x = 2;y = 0,73
+318; AEE 6. J
+
+7.0) Aproximadamente 9,151.
+b) Aproximadamente 5,959.
+«) Aproximadamente 0,705.
+
+m sena, 50[sen a + sen B)
+
+sen B sen (a +B)
+m sen (45º — a
+10, ro ni
+1
+12,10 1s >
+14.14cm 152/17
+
+16. Diagonal BD = 2./39 cm;
+diagonal AC = 24/109 cm
+
+mas A/T N19, BL
+
+20. 2] = cos 36]
+21.0=62;x=4,13;y=4,76
+22. Aproximadamente 5 459 m.
+23. Aproximadamente 496,7 m,
+
+24.2/39m 25.111,6km
+
+Desafio emequipe.
+Aproximadamente 56,6º.
+
+Para refletir
+
+Página 207
+
+No losango dado, cada ângulo mede 20º,
+Como a soma das medidas dos ângulos inter.
+nos de qualquer quadrilótero é 360°, temos:
+x+x+ 20º + 20º = 360º >
+
+= 2x = 360° — 40º = 320º =x = 160º
+
+Capitulo 16
+
+1.9) + rad
+b E rod
+d = rad
+20)30º dj 150°
+bj36º e) 67°30"
+gas pus
+.Srad 4, Aproximadamente 1,57 cm.
+
+3
+5.31,4em
+6. Aproximadamente 15,7 em.
+
+7.0) a = 60° +k 360°, comk EZ
+bJa = 120° + k- 360°, comk EZ
+a = 240" + k- 360°, comk EZ
+da = 300° + k- 360°, comk EZ
+
+da= 7 + 2kx, comk eZ
+
+fla= ZE 4 2x, comk eZ
+
+g)a= SE + 2h, comkeZ
+
+hha = HE + 2, comk eZ
+
+6
+5 3n
+8.0)325° a) rad
+60° bY) SE rad
+gor) YE rad
+qo il Grad
+j320º N rad
+9 100 m)frad
+
+aaja = 80º +k 9607, KEZ
+b)a = 60° +k- 360, ke Z
+ca = 200° +k- 360, kE 2
+
 Scanned by CamScanner
-Scanned by CamScanner
+
+[OCR: scanned page]
+gu” a lalla
+a E
+z
+
+E 4, comkez
+
+3
+3r +2km, com k € Z
+
+p ...[truncated]
 
 ### Matematica/Calendario_Eletivaseobrigatorias_PPEA_2019.1-sem-Desus.pdf
 - Size: 162148 bytes | Pages: 2 | SHA-256: 07936ed62862b8bc799828da9f6db8eb51e8452f0e5b9a034cac4850862d249d
@@ -5067,13 +5787,127 @@ Atividades obrigatórias e eletivas ofertadas em 2019.1
  16 22 23
 
 ### Matematica/Cap 35 Polinomios.pdf
-- Size: 5213960 bytes | Pages: 12 | SHA-256: 1cb6b1e0f6dc0ff7ab6e41db24dc337719a67cadf0cf031ce514e506d7e9d11b
+- Size: 5213960 bytes | Pages: 12 | SHA-256: 1cb6b1e0f6dc0ff7ab6e41db24dc337719a67cadf0cf031ce514e506d7e9d11b | OCR used
 - PDF title: Novo Documento 2019-09-23 13.39.20
 - PDF author: CamScanner
 
 --- EXTRACTED TEXT ---
+o
+>
+a
+[e]
+o
+
+Introdução
+
+Na resolução de problemas, é muito comum ocorrerem
+siluações em que a leitura e a compreensão do enunciado
+nos levam a formular expressões que permitam depois a re-
+solução do problema, por meio de uma equação oriunda
+dos expressões oblidas. Imagine, por exemplo, que, em de-
+terminados problemas, os enunciados nos levem às seguintes.
+figuras e suas dimensões:
+
+x+3
+
+x+2
+
+x+2
+
+A primeira figura é uma região retangular de dimensões
+xex + 3, cujo perímetro é indicado pela expressão:
+
+2x+2(k+3] ou 4x+6
+e cuja área é indicada por:
+xk+3) ou x2+3x
+
+A segunda figura é um cubo com arestas de medida x,
+cuja área total é indicada por:
+
+6x?
+
+e cujo volume é expresso por:
+
+A terceira figura é ouho cubo com arestas x + 2, cy
+área total é:
+
+lx + 2)? ov Ok? + dx + 4) ou 6x? + 2dx 494
+e cujo volume é expresso por:
+
+k+2) ov xX2+6x+12x+8
+
+Todas essas expressões são chamadas expressões pol.
+nomiais ou polinômios, cujo estudo você já iniciou no ensino
+fundamental e será aprofundado neste capítulo.
+
+Definição
+Chamamos expressão polinomial ou polinômio na variá-
+ss Sao ds ea
+
+ax ton! Ha, ox +. + al +X + Oy
+
+em que:
+
+© Gy, Oy =, Gy 2, «e Ga, 1, Gp SÃO números complexos
+denominados coeficientes;
+
+* né um número inteiro positivo ou nulo;
+
+* o maior expoente de x, com coeficiente não-nulo, é o grau
+da expressão.
+
+Veja, por exemplo, as expressões polinomiais:
+
+12] 4x + 6: expressão polinomial do 1º grau (grau 1).
+
+28) + 3x: expressão polinomial do 2º grau (grau 2)
+
+3º) xº: expressão polinomial do 3º grau [grav 3).
+
+4?) 6x? + [1 — ik + 5: expressão polinomial do 2º grau
+(grau 2).
+
+GTM Que nome se dá às expressões seguintes!
+REFLETIR do) oneal b) x4 + 68 + Ox + 8
+
+Pela definição, não são expressões polinomiais:
+1x2 + 3x71 + 1, poiso expoente da variável x não pode
+ser negativo.
+
+a] i] n Ra =
+28158 + 7 + 1, pois a variável x não pode aparecer
+
+em denominador.
+ao
+38x? + 5x? + 6, pois o expoente da variável x não
+pode ser fracionério,
+
+48) Uk + 64% + 2, pois a variável x não pode aparecer
+sob radical.
+
 Scanned by CamScanner
-Scanned by CamScanner
+
+[OCR: scanned page]
+| =epituio 35 + Polinômios é equ
+
+E Função polinomial
+
+As funções complexas f: € — € definidas por expressões
+polinomiais são denominadas funções polinomiais. Assim
+Ulf] = 2x — | é uma função polinomial de grau 1
+2º] gh) = 3xº— 2x — 1 é uma função polinomial de grav 2.
+38h) = x — 6X + x — 1 & ume função polinomial de
+
+grou 3
+48) pla) = x‘ — ix? é uma função polinomial de grau 4.
+
+Então, toda função definida por:
+
+de a-1
+fd = ax" Ha eo! +. + ax + ax +09
+
+| para todo x complexo, é denominada função polinomial de
+grau n, em q ...[truncated]
 
 ### Matematica/Exercícios - Determinantes_ec916497aabe621e6c39e050682625f9.pdf
 - Size: 400029 bytes | Pages: 1 | SHA-256: 3bad18423659621ddf94f8147bbf30b9d20e3344e70b34ab667d2e19ec3f14f0
@@ -5148,49 +5982,736 @@ Turma: 3º ano
 Gabarito:
 
 ### Matematica/Livros/Cap 16 - Conceitos trigonométricos básicos.pdf
-- Size: 1768415 bytes | Pages: 6 | SHA-256: a1116ac00b2741b535acac9a3fb7242e5a4aa3eb6aa61ba0428f78e648b772e4
+- Size: 1768415 bytes | Pages: 6 | SHA-256: a1116ac00b2741b535acac9a3fb7242e5a4aa3eb6aa61ba0428f78e648b772e4 | OCR used
 - PDF title: Novo Documento 2018-05-17 (2)
 - PDF author: CamScanner
 
 --- EXTRACTED TEXT ---
+capítulo
+
+| Introdução
+
+Nos capítulos anteriores, estudamos a Trigonometria, tal
+quo elo apareceu hé milhores de anos, com o objetivo ds
+soher triângulos. Nos próximos copítulos vamos fazer um estu-
+do mais abrangente de seno, cosseno e tangente, uma
+necessidade mais recente da Matemática. Nesse novo contex
+fp, otriôngulo retângulo é insuficiente para as definições neces-
+sárias e lemos a necessidade de definir um novo “ambiente”
+a Trigonometria: a circunferência unitária ou círculo uni-
+tério (também chamado circunferência trigonométrica),
+Neste capítulo veremos conceitos necessários para esse
+novo estudo.
+
+Bl Arcos e ângulos
+
+Vamos recordar alguns conceitos já conhecidos da Geo-
+meia plano:
+* arco geométrico: é uma das partes da circunferência deli-
+mitada por dois pontos, inclusive. Se os dois pontos coin-
+cidirem, teremos arco nulo ou arco de uma volta.
+
+arco AB
+
+o.
+
+A
+
+* aíco e ângulo central: todo arco de circunferência tem um
+ôngulo central que o sublende.
+
+Ff)
+
+arco: CD
+
+oreo: AB
+ôngulo central: COD
+
+$rgulo central; AOB
+
++ Comprimento da circunferência de raio r: C = 2mr.
+Somprimento e medida de arco: a medida de um arco 6 a
+ida do ângulo central que o subtende, independente-
+Tente do raio da circunferência que contém o arco, Usam-
+‘© geralmente unidades como o grau e o radiano para
+edit arcos,
+
+Conceitos inlgonométricos básicos
+
+209)
+
+* O comprimento do arco é a medido linear do arco, sendo
+usados unidades como “metro”, “centímetro”, etc.
+
+Considere cinco circunferências concêntricas de raios di
+ferentes e um mesmo ângulo central subtendendo arcos
+‘em todas elos. Os cinco arcos terão a mesma medida?
+E terão o mesmo comprimento?
+
+Unidades para medir
+arcos de circunferência
+(ou ângulos)
+
+As unidades mais usadas para medir arcos de circunfe-
+rência [ou êngulos) são o grau e o radiano.
+
+* Grau: quando dividimos uma circunferência em 360 par-
+tes congruentes, cada uma dessas partes é um arco de um
+grau (1°). o
+Considere o arco AB, que vai de A para B no sentido anti-
+horário:
+
+B
+(1 6
+
+arco AB de 90º arco AB de 180º
+{um quarto de volta) Imeia volta)
+AmB
+a) =
+arco AB de 270º arco AB de 360º ou 0º
+[três quartos de volta) {uma volta ou nulo)
+
++ Radian: um arco de um ER TS)
+radiano (1 rad) é um arco EDP a medida do segmen-
+cujo comprimento retifica x obtido será Igual à
+do é igual ao raio da cir- pasa
+
+cunleréncia, Isso deve ser
+interpretado da seguinte
+
+mento, a i
+forma: se lemos um ângu- compondo Todo,
+lo central do medida | radiano, então ele subtende um
+
 Scanned by CamScanner
-Scanned by CamScanner
+
+[OCR: scanned page]
+Unidade 3+ Trigonometiio o
+
+arco de medida | radiano [l ...[truncated]
 
 ### Matematica/Livros/Cap 16 a 20 - Respostas.pdf
-- Size: 1223442 bytes | Pages: 4 | SHA-256: f2e53f069d15568baf8caccf952d548dd7dcf2e1eaf5c37c42be722eff7c6b9a
+- Size: 1223442 bytes | Pages: 4 | SHA-256: f2e53f069d15568baf8caccf952d548dd7dcf2e1eaf5c37c42be722eff7c6b9a | OCR used
 - PDF title: Novo Documento 2019-04-29 11.04.04
 - PDF author: CamScanner
 
 --- EXTRACTED TEXT ---
+Respostas
+
+Ea —=
+Capitulo 14
+
+1. Índice 1.
+
+2. Indice = 2
+4.25 m 5.10 m
+3 3
+6.a) Ei d ir
+4 4
+Dica as A
+7. Sim
+8.0) 90º
+b) senB =
+
+sen€ =
+
+9.0) senG = 11;
+6
+W
+
+pent
+
+b) 25 cme S/TT cm
+
+ST, y, fT
+
+ay 5
+
+= Sitgem So
+
+Wgsena= Spilga= 15
+
+b) 41,6 m
+12.0,173
+
+14. Poste: 18 m; fios: 21,2 me 26,9 m apro-
+ximadamente
+
+15. AC = 8 cm; m(B) = 53°; m(C] = 37°
+
+13.0,3098
+
+0,6; cos B = 0,8;
+
+16.0) sen B
+5; B = 37°
+
+tg B = 0,
+
+b}senB = 4; cosB
+
+tgB=
+
+17.0) sen 45° =
+
+ig 45° = 1
+
+b) sen 30
+
+43
+=
+
+cd) sen 60° =
+1960" = fT
+12.0)x=6 Jx=6 eJx=10
+bx=94 dx=6 Bx=512
+19.4=50,/3 20.5/m 21.22 m
+
+22,(20+6fF)m 23, 50./ m
+24. 540 m; oproximadamente 2062 m.
+25.R$ 10,00
+
+26.59,7m 275,04 m
+
+28, 120m
+
+29.b) 600(3 - /3)m =780m
+
+30.408m 31.5.3 e5
+
+32. 188 unidades de comprimento
+
+33.391,40m 34.6633km
+
+35.30º 36. Aproximadamente 41º.
+
+37.0)5m/92 b)35/3 N
+
+38.160) so dé
+
+Desafio em dupla - ==
+hep. O Briga
+“Pqge-tgp
+
+Para refletir
+
+Pégina 188
++ Para que o indice sejo 1, a altura e o afas-
+tamento devem ser iguais.
+Para que o indice seja maior que 1, a altu-
+ra deve ser maior que o afastamento.
++ A de indice de subida moicr.
+Página 189
+hy hz
+ca<p dic dr,
+B a a
++ Ângulo a; sen a; ângulo de subida a (de
+
+seno maior).
+* A que tem ângulo de subida B; cos B; ôn-
+gulo de subido a (de cosseno menor)
+
+Capítulo 15
+
+mL af
+AZ AT
+i 4-2
+2.0)0 )0
+a. 100/27 4x = 2;y = 0,73
+318; AEE 6. J
+
+7.0) Aproximadamente 9,151.
+b) Aproximadamente 5,959.
+«) Aproximadamente 0,705.
+
+m sena, 50[sen a + sen B)
+
+sen B sen (a +B)
+m sen (45º — a
+10, ro ni
+1
+12,10 1s >
+14.14cm 152/17
+
+16. Diagonal BD = 2./39 cm;
+diagonal AC = 24/109 cm
+
+mas A/T N19, BL
+
+20. 2] = cos 36]
+21.0=62;x=4,13;y=4,76
+22. Aproximadamente 5 459 m.
+23. Aproximadamente 496,7 m,
+
+24.2/39m 25.111,6km
+
+Desafio emequipe.
+Aproximadamente 56,6º.
+
+Para refletir
+
+Página 207
+
+No losango dado, cada ângulo mede 20º,
+Como a soma das medidas dos ângulos inter.
+nos de qualquer quadrilótero é 360°, temos:
+x+x+ 20º + 20º = 360º >
+
+= 2x = 360° — 40º = 320º =x = 160º
+
+Capitulo 16
+
+1.9) + rad
+b E rod
+d = rad
+20)30º dj 150°
+bj36º e) 67°30"
+gas pus
+.Srad 4, Aproximadamente 1,57 cm.
+
+3
+5.31,4em
+6. Aproximadamente 15,7 em.
+
+7.0) a = 60° +k 360°, comk EZ
+bJa = 120° + k- 360°, comk EZ
+a = 240" + k- 360°, comk EZ
+da = 300° + k- 360°, comk EZ
+
+da= 7 + 2kx, comk eZ
+
+fla= ZE 4 2x, comk eZ
+
+g)a= SE + 2h, comkeZ
+
+hha = HE + 2, comk eZ
+
+6
+5 3n
+8.0)325° a) rad
+60° bY) SE rad
+gor) YE rad
+qo il Grad
+j320º N rad
+9 100 m)frad
+
+aaja = 80º +k 9607, KEZ
+b)a = 60° +k- 360, ke Z
+ca = 200° +k- 360, kE 2
+
 Scanned by CamScanner
-Scanned by CamScanner
+
+[OCR: scanned page]
+gu” a lalla
+a E
+z
+
+E 4, comkez
+
+3
+3r +2km, com k € Z
+
+p ...[truncated]
 
 ### Matematica/Livros/Cap 17 - Seno, cosseno e tangente na circunferência.pdf
-- Size: 1420633 bytes | Pages: 6 | SHA-256: 490483fc07fdc895d7accdbf5772d927f5de9b92e3cfd5f17d706c006acba600
+- Size: 1420633 bytes | Pages: 6 | SHA-256: 490483fc07fdc895d7accdbf5772d927f5de9b92e3cfd5f17d706c006acba600 | OCR used
 - PDF title: Novo Documento 2018-05-22
 - PDF author: CamScanner
 
 --- EXTRACTED TEXT ---
-Scanned by CamScanner
-Scanned by CamScanner
+I
+
+o
+>
+a
+E)
+v
+
+Introdução
+
+No copítulo 14, 05 valores sen a, cos a e tg a foram
+definidos apenas para ângulos agudos, ou seja, para
+
+z :
+O<a<F, coma indicando a medida do ângulo em
+
+radianos.
+Para esses valores de a foram demonstradas duas impor
+tantes relações:
+
+sePatcs?a=1 e tga = sna
+
+cosa
+No copitulo 15, os valores de sen a, cos a e tg a foram
+
+estendidos para a = O [ângulo nulo), a = + (angulo reto)
+
+e £ <a <x [ângulos oblusos) para possibilitar a resoly-
+
+2
+ção de triângulos quaisquer, mas sem a justificativa desses
+valores
+
+Neste capitulo, vamos estender a noção de sen a, cos a
+etga para todos os valores reais de a, justificando seus vo-
+lores de modo que sejam mantidas as duas relações funda-
+mentois (sent a+cota=lelga= seno), Assim,
+
+cosa
+
+poderemos definir seno, cosseno e tangente como funções
+de variáveis reais, quando for conveniente. Por isso, muitos
+vezes nos referimos ao seno, cosseno e tangente como fun-
+ções trigonométricas. Porém, a formalização das funções tri-
+gonométricas só será feita no capítulo 20.
+
+A idéia de seno,
+
+cosseno e tangente
+
+de um número real
+
+Consideremos P(x, y) um ponto da circunferência trigono-
+
+métrico, ponto final do arco de medida rad, definido a par
+fir do número real a
+
+Seno, cosseno e fangente
+nalcircUnferencia inigonomefrica
+
+Nessas condições, definimos:
+
+sen a = ordenada de P
+cos a = abscissa de P
+
+ga = SE, cosa £O
+
+cos
+
+Observe que essa definição coincide com aquela dada
+para ângulos agudos, pois, como todos os pontos da circun-
+ferência trigonométrica estão à distância 1 da origem, pela
+relação de Pitágoras temos:
+
+sen?a + cota =|
+
+Assim, essa definição estendida agora para qualquer nú-
+mero real mantém as relações fundamentais.
+
+Observe também que tg a não é definida para alguns
+valores de a, como para a = E ea = +, em que
+
+cosa = 0,
+
+Observações:
+
+1) Dessa forma, co associar um número real a a um arco da
+circunferência, estamos associando o número real ao pon-
+to P cuja abscissa é o cosseno de a e cuja ordenada é o
+seno de a
+
+2) Apesar de a definição de seno e cosseno na circunferên-
+cia trigonométrica necessitar do arco em radianos — por
+causa da associação com os números reais [como
+exposto no capítulo 16) -, não há problema em se referir
+aos valores dos ângulos em graus. Então, agora pode-
+mos pensar em seno e cosseno de arcos [ou ângulos)
+maiores do que 90º, algo impensável quando se traba-
+thava com Wriéngulos retângulos. Também podemos
+pensar em senos e cossenos de ângulos negativos!
+
+Valores notáveis de seno
+e cosseno
+
+Observe nas figuras a seguir os pontos A(1, O), BIO, 1),
+A!-1, 0) e B10, —1). ...[truncated]
 
 ### Matematica/Livros/Cap 18 - Relações e Equações Trigonométricas.pdf
-- Size: 948313 bytes | Pages: 4 | SHA-256: 9728a7189ea7daa6a3f1781980e70420baf8b995cbb5e98dbeb7ede56d5eb752
+- Size: 948313 bytes | Pages: 4 | SHA-256: 9728a7189ea7daa6a3f1781980e70420baf8b995cbb5e98dbeb7ede56d5eb752 | OCR used
 - PDF title: Novo Documento 2018-05-22 (1)
 - PDF author: CamScanner
 
 --- EXTRACTED TEXT ---
+o
+>
+e
+o
+o
+
+Relações fundamentais
+
+Além de seno, cosseno e tangente, existem outras três fun-
+ções trigonométricas, importantes mais pelo seu valor históri-
+
+co do que por qualquer outro molivo. São elas: secante,
+cosseconte e colangente. 2
+
+As relações entre os valores das funções trigonométricos
+de um mesmo arco são denominados relações tigonoméji.
+cos. já conhecemos duas delas, consideradas fundamentais:
+
+sen? x tcos’x = 1 para todox ER
+
+sen x
+cos x
+
+tgx= para lodo x # -T + km
+
+Existem outras relações fundamentais:
+
+1 cos x
+Igx =—— =
+colg ox senx PAG todo x + kz
+1 z
+= ta =
+secx = x Pora do x # 3 +kn
+cossecx = pora todo x # km
+
+sen x
+
+GL Para simplificar as expressões, consideramos o fator
+EHSL? k € Z sempre que não especificado,
+
+Vejamos alguns exemplos de aplicações dessas relações.
+Exemplos:
+
+18) Sendo sen x = — 1 dm
+
+= coma <x<
+
+4 37 vamos deter-
+
+minor tg x e sec x.
+2 iy 2
+sen? x + cos? x = | =(-4) + cos? x= =
+
+= cos?x = 2 = cosx= +
+
+2 15
+16 4
+
+Como x é do 3º quadrante, cos x =
+
+equações trigonométricas
+
+28) Vamos simplificar o expressão
+colg x +
+y= Lolixtcosecx syrondo cx < E
+Sen x 2
+Escrevendo todos os lemos do expressão em função de
+senxecosx, temos:
+
+cosx 4 1
+y= <lgx+cosecx _ “sonx “Ten _
+sen x sen x
+cosx+ 1
+
+senx = coset) any _
+
+sen x sen x
+= osx+] 0 1 _ cosx+]
+
+sen x sen x sen? x
+Como sen? x + cos? x = | es sen?x = 1 — cos? x, faze-
+mos a substituição:
+
+cosx+1 _ copo =
+
+y=
+
+T—cos®x Iressall- cos
+Ra
+= cos
+
+Portanto, y
+
+(Ea) Pora 0 < x < F existem todas os funções Iigonomé-
+
+ricos envolvidos no exemplo.
+
+Exercícios propostos
+
+1. Determine os valores dos demais funções trigonom:
+de um arco x quando:
+1 3n
+
+olsenx= — e SE <x < 2x.
+z ATENI
+
+bl cosx= 3 e0<x<T. Conotsca :
+c) cossecx = ~/F en<x< SE
+digx= JF eO<x<F
+
+2, Sendo cos x = É e0<x< 5. calevle o valor de
+sen? x — 3 sen x.
+
+3. Sabendo que cos o = ~~ o E co<r,
+determine o valor de (1 + sen al[1 — sen a).
+
+4, Dado cos x = . comO<x <2, determine o
+
+2
+
+valor de sec x + cossec x.
+
+2
+
 Scanned by CamScanner
-Scanned by CamScanner
+
+[OCR: scanned page]
+5.Se cosa =
+
+cosseca — sena q
+
+expressãoy = a
+
+implifique as expressões:
+sec x — cossec x
+—colgx
+b) y = [sec x — cos xilcossec x — sen xlllg x + colg x)
+
+aly =
+
+_solgx = | __ dodo
+
+7. ir =
+Determine o valor de A = e ac%
+
+et
+cosx =
+
+Relações decorrentes
+das fundamentais
+
+A partir das relações fundamentais podemos chegar o ou-
+tras relações também importantes:
+
+1) sen? x + cos? x = =
+
+2 2
+= seia 4 coin 1
+cos? x cos? x
+
+>
+cos? x
+
+= Ig?x + 1 = sec? x para cos x + O
+
+= sec?x poox# B+kn kez
+
+QD ne doe cinta 1 com tg? x + 1). |
+
+2) sen? x + cos?x = 1 =>
+2 2
+= sex coxo Ds
+sen?x senix se ...[truncated]
 
 ### Matematica/Livros/Cap 8 PA e PG.pdf
-- Size: 6695507 bytes | Pages: 18 | SHA-256: a78ed4601b5c2b684b9d999fefbc8b2c9eca0d59c34ba0626235f1b0b3fff518
+- Size: 6695507 bytes | Pages: 18 | SHA-256: a78ed4601b5c2b684b9d999fefbc8b2c9eca0d59c34ba0626235f1b0b3fff518 | OCR used
 - PDF title: Novo Documento 2019-12-02 08.59.21
 - PDF author: CamScanner
 
 --- EXTRACTED TEXT ---
-Scanned by CamScanner
-Scanned by CamScanner
+o
+>
+o
+°
+o
+
+Introdução
+
+Examine estas duas siluações:
+
+1º) Um corpo caindo livremente (desprezandose a resistén-
+cia do ar} tem, ao final do primeiro segundo, velocidade
+de 9,8 m/s; velocidade de 19,6 m/s no final do segundo
+seguinte; de 29,4 m/s no final do terceiro segundo; e as-
+sim por diante. Continuando assim, qual será sua veloci-
+dade no final do décimo segundo?
+
+28) Ao lançamos uma moeda, teremos dois resultados possi-
+veis: cara ou coroa.
+Se lançarmos duas moedas diferentes, por exemplo, uma
+de R$ 0,10 e outra de R$ 0,50, teremos quatro possibili-
+dades: (cara, cara}, (cara, coroa), (coroa, coroa) ou [co-
+Toa, cara).
+Se langarmos três moedas rpm Explicit os core
+diferentes, serão oito os re- atte ners
+sulados possíveis, e assim Soo TEE
+por diante.
+A relação entre o número de moedas e o número de resul-
+tados é mostrado na tabela:
+
+Número de moedas | Número de resultados
+1 2
+2 4
+3 8
+4 16
+5 32
+
+Vemos que 2 = 2!; 4 = 2%, 8 = 2%; 16 = 24, 32 = 2º;
+ee.
+
+Então, se n é o número de moedas, o número de resulta-
+dos é dado por 2º.
+
+Neste caso, temos uma sequência:
+
+(2, 4, 8, 16, 32, ...).
+Qual será o total de resultados se langarmos 8 moedas?
+
+Neste capitulo aprofundaremos o estudo de sequências
+©, em particular, as seguências chamadas de progressão ari
+mética e de progressão geoméirica, já mencionadas no
+capítulo 2, de funçães. Com esses conceitos poderemos re?
+solver situações como as evemplificadas a outras envolvendo
+sequências.
+
+Seqiéncias
+
+Em muitas situações da vida diária aparece a idéia de
+
+segiência ou sucessão. Assim, por exemplo, temos:
+* a segiência dos dias da semana
+
+(domingo, segundo, ..., sóbado)
+* a seqiiéncia dos meses do ano
+
+lioneiro, fevereiro, ..., dezembro)
++ a seqiiéncia dos números noturais (0, 1, 2, 3, 4, -..)
+cia dos anos, a partir de 1990, nos quais a
+Copa do Mundo de Futebol é realizada
+(1990, 1994, 1998, 2002, 2006, 2010, ...)
+
+Em todas essas situações observamos uma certa ordem
+nos elementos da seguência. Esses elementos são também
+chomados termos da sequência ou sucessão. Na set
+dos meses do cno, temos:
+
+cia
+
+1º termo: janeiro, 2º term
+zembro.
+
+Se representamos o 1º termo por a; (lése a índice um),
+o 2º termo por a2, o 3º por a3, e assim por diante, até o ter-
+mo de ordem n ou enésimo termo (a,], essa sequência pode-
+rá ser representada por:
+
+: fevereiro, ..., 12º termo: de
+
+(01, 2, 03... 0)
+Nesse exemplo, temos:
+
+ay = janeiro Q}9 = outubro
+
+q, = julho ay = dezembro
+
+Definição
+
+Uma sequência finita de n termos é uma função cujo do-
+mínio é o conjunto numérico (1, 2, 3, ..., n}. Os números do
+contradominio são indicados por ...[truncated]
 
 ### Matematica/Livros/Dante_Volume_Unico.pdf.pdf
 - Size: 643704 bytes | Pages: 78 | SHA-256: f0c38e400be7706bc99a6c97eb6e5cea9fce186cc0c8a4c897189633f16ee0f7
@@ -5237,10 +6758,84 @@ Parte II
  integração com outros temas matemáticos .....................................................................42
 
 ### Quimica/2o-ano/Auto Avaliação Respondida.pdf
-- Size: 185757 bytes | Pages: 2 | SHA-256: 82ca73e41f673f9a921e085ec0e5f7f55fcd5c019db0b77df9411eaf11b1fd34
+- Size: 185757 bytes | Pages: 2 | SHA-256: 82ca73e41f673f9a921e085ec0e5f7f55fcd5c019db0b77df9411eaf11b1fd34 | OCR used
 
 --- EXTRACTED TEXT ---
-[No extractable text on first two pages]
+QUÍMICA — 3º ANO — APNP — 1ºBLOCO
+
+Autoavaliação
+
+Após refletir sobre seus valores, atitudes e capacidades nesse primeiro momento de APNP,
+especificamente dentro da Disciplina de QUÍMICA, solicita-se:
+
+PARTE 1: Responda as questões abaixo marcando com um X a alternativa que melhor
+representa a sua opinião de acordo com a escala (Raramente / Às vezes / Quase sempre) e em
+seguida devolva a atividade respondida.
+
+Valores / atitudes / capacidades Raramente | Às vezes | Quase sempre
+
+1) Fui pontual? x
+
+2) Fui assíduo?
+
+4) Fiz as atividades propostas?
+
+x
+3) Estive atento? x
+x
+
+5) Fui organizado: fiz registros, anotações, com
+meu material de aula? x
+
+6) Cumpri prazos e respeitei combinados? x
+
+7) Demonstrei interesse pelos assuntos
+
+8) Colaborei, positivamente, nas atividades em
+grupo e nas aulas? xX
+
+9) Dei a minha opinião e respeitei as dos
+
+outros? x
+
+10) Procurei cultivar a amizade e a ajuda
+
+mútua? xX
+
+11) Estudei diariamente os assuntos dados nas
+
+aulas? xX
+
+12) Tentei corrigir os meus erros? X
+13) Fui capaz de organizar e desenvolver meu
+
+trabalho sozinho? x
+14) Participei das aulas de maneira dedicada? xX
+
+15) Relacionei-me bem com meus colegas? x
+
+[OCR: scanned page]
+16) Fui correto no meu relacionamento com a
+professora?
+
+17) Respeitei as regras de funcionamento das
+APNP desta disciplina?
+
+18) Fui perseverante (não desisti diante das
+dificuldades)?
+
+19) Adquiri conhecimentos?
+
+X/X|xX | x
+
+20) Fui capaz de articular os conhecimentos
+adquiridos nos testes e atividades? x
+
+PARTE 2: Gostaria ainda de dizer que:
+
+Consegui aprender bem com o ensino a distância, no moodle e complementando com
+
+plataforma https: / /www.khanacademy.org/
 
 ### Quimica/2o-ano/Autoavaliação_6d8698577d7df123df0c3eaae3d8fd3a.pdf
 - Size: 436930 bytes | Pages: 2 | SHA-256: 95c6e631e94d2dbfa2dbd3cc658045aaa28508b484feecf98a5f63d68690348b
