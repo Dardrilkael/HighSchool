@@ -14,13 +14,20 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Check out organization branch
         uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}
-      - name: Install PDF text tools
-        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Ensure PDF text tools are available
+        timeout-minutes: 4
+        run: |
+          if command -v pdftotext >/dev/null 2>&1 && command -v pdfinfo >/dev/null 2>&1; then
+            pdftotext -v
+          else
+            sudo apt-get install -y poppler-utils
+          fi
       - name: Extract PDF first pages
         run: python3 tools/audit_pdfs.py
       - name: Commit temporary audit report
