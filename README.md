@@ -31,8 +31,8 @@ Acervo de materiais de estudo, apostilas, livros, listas, trabalhos e documentos
 
 ## Integridade do acervo
 
-- Os PDFs restantes foram inspecionados pelo texto das duas primeiras páginas; arquivos digitalizados receberam OCR.
-- Os documentos mantidos não tiveram seu conteúdo alterado.
+- Os 131 PDFs originais foram revisados com extração de texto das duas primeiras páginas; arquivos digitalizados receberam OCR.
+- O conteúdo dos documentos mantidos não foi alterado.
 - Foram removidas apenas cinco cópias PDF byte a byte idênticas, mantendo uma cópia de cada documento.
 - Versões em formatos diferentes (por exemplo, DOC, DOCX e PDF) foram mantidas.
 - Arquivos `desktop.ini` foram removidos por serem metadados locais do Windows.
