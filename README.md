@@ -1,37 +1,44 @@
 # Biblioteca de materiais escolares
 
-Repositório de apoio aos estudos: apostilas, livros, listas de exercícios, revisões, imagens e outros materiais reunidos por disciplina.
+Acervo de materiais de estudo, trabalhos, livros, listas e documentos acadêmicos.
 
 ## Disciplinas
 
-| Disciplina | Conteúdo |
+| Área | Conteúdo |
 |---|---|
-| [Biologia](Biologia/) | Materiais separados por ano e bimestre. |
-| [Química](Quimica/) | Materiais do 2º ano e arquivos de apoio. |
-| [Física](Fisica/) | Apostilas e listas organizadas por assunto. |
-| [Matemática](Matematica/) | Livros, capítulos e exercícios. |
-| [Geografia](Geografia/) | Capítulos, imagens e trabalhos. |
-| [História](Historia/) | Textos, livros, áudios e materiais de aula. |
-| [Língua Portuguesa](Lingua-Portuguesa/) | Textos e documentos. |
-| [Inglês](Ingles/) | Materiais de preparação e exames. |
-| [Eletrônica Digital](Eletronica-Digital/) | Apostilas, exercícios e materiais de referência. |
-| [Automação](Automacao/) | Apostilas, ementas e documentos. |
+| [Biologia](Biologia/) | Materiais organizados por ano letivo e bimestre. |
+| [Química](Quimica/) | Conteúdos por ano e área, incluindo eletroquímica. |
+| [Física](Fisica/) | Apostilas e listas por assunto. |
+| [Matemática](Matematica/) | Livros, exercícios, álgebra linear e lógica matemática. |
+| [Geografia](Geografia/) | Geografia física, humana, conflitos e estudos regionais. |
+| [História](Historia/) | História do Brasil, períodos históricos e trabalhos. |
+| [Língua Portuguesa](Lingua-Portuguesa/) | Literatura, língua e materiais de leitura. |
+| [Inglês](Ingles/) | Cambridge e materiais de exames. |
+| [Eletrônica Digital](Eletronica-Digital/) | Apostilas e ferramentas de lógica digital. |
+| [Automação](Automacao/) | Automação industrial, controle e motores. |
+| [Gestão Industrial](Gestao-Industrial/) | Trabalho de Gestão Industrial e seus arquivos-fonte. |
+| [Engenharia Ambiental](Engenharia-Ambiental/) | Calendários e materiais acadêmicos relacionados. |
+| [Pesquisa](Pesquisa/) | Documentação de projetos de pesquisa e ética em pesquisa. |
+| [Projetos](Projetos/) | Projetos integradores e documentos gerais de eventos científicos. |
 
 ## Organização
 
-- As pastas de disciplinas ficam na raiz.
-- Quando a informação existe, os materiais são agrupados por ano escolar e bimestre.
-- Em Física, as listas são separadas por assunto.
-- Os nomes originais dos documentos foram preservados sempre que possível.
-- Arquivos auxiliares e imagens associados aos documentos permanecem junto ao material de origem.
+- As disciplinas ficam agrupadas por assunto e, quando conhecido, por ano e bimestre.
+- Documentos que abrangem mais de uma disciplina ficam em **Projetos**.
+- Trabalhos de turma com versões editáveis e exportações ficam agrupados em **Gestão-Industrial**.
+- Materiais de pesquisa e documentos de comitês de ética não ficam misturados com apostilas de disciplinas.
+- Arquivos complementares permanecem próximos do material a que pertencem.
 
-## Convenções
+## Integridade do acervo
 
-- Use nomes de pastas claros e consistentes, preferencialmente em português.
-- Identifique ano, bimestre e assunto quando essas informações forem conhecidas.
-- Não renomeie nem descarte documentos apenas com base em nomes parecidos: confirme o conteúdo antes.
-- Ao adicionar material, prefira PDF para documentos finais e mantenha arquivos editáveis quando forem relevantes.
+- Os documentos originais foram preservados; esta reorganização não altera o conteúdo dos PDFs.
+- Foram removidas apenas cinco cópias PDF byte a byte idênticas, mantendo uma cópia de cada documento.
+- Versões em formatos diferentes (por exemplo, DOC, DOCX e PDF) foram mantidas.
+- Arquivos `desktop.ini` foram removidos por serem metadados locais do Windows, não material escolar.
+- O submódulo `School-Subjects` foi mantido sem alterações.
 
-## Observações
+## Convenções para novos materiais
 
-Este acervo contém materiais históricos de diferentes períodos letivos. A classificação reflete a estrutura disponível no repositório; nem todos os arquivos têm ano, turma ou bimestre identificados.
+- Prefira nomes claros e descritivos em vez de nomes temporários ou gerados automaticamente.
+- Registre o ano, bimestre, disciplina e assunto quando essas informações estiverem disponíveis.
+- Não remova versões diferentes de um mesmo documento sem comparar o conteúdo.
