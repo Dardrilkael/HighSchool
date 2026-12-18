@@ -18,16 +18,12 @@ jobs:
       - name: Check out organization branch
         uses: actions/checkout@v4
         with:
-          ref: \${{ github.ref_name }}
+          ref: ${{ github.ref_name }}
       - name: Install PDF text tools
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y poppler-utils
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - name: Extract PDF first pages
         run: python3 tools/audit_pdfs.py
       - name: Commit temporary audit report
-        env:
-          GH_TOKEN: \${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -37,4 +33,4 @@ jobs:
             exit 0
           fi
           git commit -m "chore: generate temporary PDF content audit"
-          git push origin HEAD:\${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}
